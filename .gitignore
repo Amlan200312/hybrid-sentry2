@@ -1,0 +1,14 @@
+backend/models/*.pt
+backend/models/*.bak
+backend/recordings/
+frontend/node_modules/
+backend/venv/
+*.db
+*.sqlite3
+.env
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
